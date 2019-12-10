@@ -1,3 +1,5 @@
 La **CLARE' COMPANY**, nota azienda cinematografica torinese, ci ha contattati per la realizzazione di una applicazione software. 
 
-Essa consiste in un database nella quale un utente può ricercare un 
+
+
+Lo scopo è quello di creare una applicazione client/server in grado di ricercare all' interno di un database informazioni riguardanti film e ricevere in output tutte le informazioni necessarie.
